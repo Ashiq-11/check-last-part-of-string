@@ -1,0 +1,10 @@
+a=input()
+b=input()
+length1=len(a)
+length2=len(b)
+length_of_strs=length1-length2
+y=a[length_of_strs: ]
+if y == b:
+    print("True")
+else:
+    print("False")
